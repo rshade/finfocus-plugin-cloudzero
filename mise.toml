@@ -20,7 +20,7 @@ goreleaser = "2.20.2"
 node = "26"
 
 # Markdown linting CLI.
-"npm:markdownlint-cli2" = "0.24.1"
+"npm:markdownlint-cli2" = "0.24.2"
 
 # Lints GitHub workflow YAML files.
 actionlint = "1.7.12"
