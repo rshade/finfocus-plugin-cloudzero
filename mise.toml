@@ -29,8 +29,8 @@ actionlint = "1.7.12"
 vale = "3.27.0"
 
 # Commit message linting.
-"npm:@commitlint/cli" = "21.2.4"
-"npm:@commitlint/config-conventional" = "21.2.4"
+"npm:@commitlint/cli" = "21.3.0"
+"npm:@commitlint/config-conventional" = "21.3.0"
 # ---------------------------------------------------------------- openspec
 # Spec-driven change process. Run it as `mise exec -- openspec ...`.
 # The tool id is the npm package, not `openspec`.
