@@ -1,5 +1,8 @@
 # FinFocus CloudZero Plugin
 
+![FinFocus](assets/finfocus-logo-horizontal-light.svg#gh-light-mode-only)
+![FinFocus](assets/finfocus-logo-horizontal-dark.svg#gh-dark-mode-only)
+
 FinFocus plugin that reads historical cost, budgets, and optimization
 recommendations from the CloudZero REST API v2. Cost covers AWS, Azure, and GCP resources when a resource-level
 CloudZero dimension is configured.
