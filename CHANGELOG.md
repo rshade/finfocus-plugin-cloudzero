@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4](https://github.com/rshade/finfocus-plugin-cloudzero/compare/v0.1.3...v0.1.4) (2026-12-08)
+
+
+### Documentation
+
+* add the FinFocus logo to the README ([#40](https://github.com/rshade/finfocus-plugin-cloudzero/issues/40)) ([63fe2f6](https://github.com/rshade/finfocus-plugin-cloudzero/commit/63fe2f618d6fbfac8c0063f7783b2fa7e2166596))
+* **readme:** link the finfocus.dev docs page ([#44](https://github.com/rshade/finfocus-plugin-cloudzero/issues/44)) ([8852fd7](https://github.com/rshade/finfocus-plugin-cloudzero/commit/8852fd737b1506f41804817c3d24230172d06341))
+
 ## [0.1.3](https://github.com/rshade/finfocus-plugin-cloudzero/compare/v0.1.2...v0.1.3) (2026-11-20)
 
 
