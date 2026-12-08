@@ -7,6 +7,10 @@ FinFocus plugin that reads historical cost, budgets, and optimization
 recommendations from the CloudZero REST API v2. Cost covers AWS, Azure, and GCP resources when a resource-level
 CloudZero dimension is configured.
 
+This plugin integrates [CloudZero](https://www.cloudzero.com/) and is a plugin for
+[FinFocus](https://github.com/rshade/finfocus), the Pulumi cost CLI.
+See the [FinFocus docs page for this plugin](https://finfocus.dev/docs/plugins/cloudzero/).
+
 ## v0.1.0 limitations
 
 This release is built from CloudZero's public docs and tested with fake HTTP
