@@ -26,7 +26,7 @@ node = "26"
 actionlint = "1.7.12"
 
 # Prose linting for documentation.
-vale = "3.27.0"
+vale = "3.31.0"
 
 # Commit message linting.
 "npm:@commitlint/cli" = "21.3.0"
