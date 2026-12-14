@@ -4,7 +4,7 @@
 
 # Keep in sync with the `go` directive in go.mod.
 # Pins match finfocus-plugin-opencost, the newest sibling toolchain.
-go = "1.27.4"
+go = "1.27.5"
 
 golangci-lint = "2.15.0"
 
