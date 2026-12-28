@@ -39,7 +39,7 @@ jobs:
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.15.0
+          version: v2.16.0
 
       # mise's go: backend needs the Go version pinned in mise.toml. setup-go
       # above is a separate toolchain and is not visible to that backend.
